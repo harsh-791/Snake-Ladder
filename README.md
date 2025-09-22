@@ -3,8 +3,8 @@
 A complete implementation of the classic Snake and Ladder board game in Java, following SOLID principles and design patterns.
 
 ## 📊 UML Class Diagram
+<img width="1766" height="842" alt="Screenshot from 2025-09-22 11-19-40" src="https://github.com/user-attachments/assets/f4a130c2-a1a3-42c2-85b2-d51d24103d5f" />
 
-![Snake and Ladder UML Diagram](uml-diagram.png)
 
 _The UML diagram above shows the complete class structure and relationships in the Snake and Ladder game implementation._
 
